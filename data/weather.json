@@ -1587,5 +1587,12 @@
     "temperature": "9.1°C",
     "windspeed": "5.8km/h",
     "timestamp": "2026-10-03T14:08:08.616800"
+  },
+  {
+    "geo": "Zelenograd",
+    "time": "2026-10-04T17:30",
+    "temperature": "11.0°C",
+    "windspeed": "3.2km/h",
+    "timestamp": "2026-10-04T14:37:16.132647"
   }
 ]
